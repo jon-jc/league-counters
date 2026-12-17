@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetchedAt": "2026-12-17T06:40:15.952Z",
+  "fetchedAt": "2026-12-17T13:49:05.766Z",
   "championRoles": 263,
   "covered": 263
  },
@@ -4929,16 +4929,16 @@
   {
    "championId": 45,
    "role": "BOTTOM",
-   "opponentId": 221,
+   "opponentId": 15,
    "games": 191,
-   "wins": 108
+   "wins": 105
   },
   {
    "championId": 45,
    "role": "BOTTOM",
-   "opponentId": 15,
+   "opponentId": 221,
    "games": 191,
-   "wins": 105
+   "wins": 108
   },
   {
    "championId": 45,
