@@ -1,7 +1,7 @@
 {
  "meta": {
-  "fetchedAt": "2026-12-25T07:00:07.288Z",
-  "championRoles": 263,
+  "fetchedAt": "2026-12-25T19:02:44.088Z",
+  "championRoles": 265,
   "covered": 265
  },
  "rows": [
@@ -694,6 +694,27 @@
   {
    "championId": 8,
    "role": "BOTTOM",
+   "opponentId": 202,
+   "games": 463,
+   "wins": 228
+  },
+  {
+   "championId": 8,
+   "role": "BOTTOM",
+   "opponentId": 81,
+   "games": 371,
+   "wins": 213
+  },
+  {
+   "championId": 8,
+   "role": "BOTTOM",
+   "opponentId": 222,
+   "games": 212,
+   "wins": 116
+  },
+  {
+   "championId": 8,
+   "role": "BOTTOM",
    "opponentId": 901,
    "games": 185,
    "wins": 103
@@ -708,6 +729,13 @@
   {
    "championId": 8,
    "role": "BOTTOM",
+   "opponentId": 221,
+   "games": 128,
+   "wins": 58
+  },
+  {
+   "championId": 8,
+   "role": "BOTTOM",
    "opponentId": 18,
    "games": 124,
    "wins": 69
@@ -718,6 +746,13 @@
    "opponentId": 15,
    "games": 110,
    "wins": 41
+  },
+  {
+   "championId": 8,
+   "role": "BOTTOM",
+   "opponentId": 55,
+   "games": 62,
+   "wins": 38
   },
   {
    "championId": 8,
@@ -1681,9 +1716,51 @@
   {
    "championId": 14,
    "role": "MIDDLE",
-   "opponentId": 800,
-   "games": 49,
-   "wins": 33
+   "opponentId": 90,
+   "games": 400,
+   "wins": 242
+  },
+  {
+   "championId": 14,
+   "role": "MIDDLE",
+   "opponentId": 103,
+   "games": 347,
+   "wins": 138
+  },
+  {
+   "championId": 14,
+   "role": "MIDDLE",
+   "opponentId": 245,
+   "games": 185,
+   "wins": 71
+  },
+  {
+   "championId": 14,
+   "role": "MIDDLE",
+   "opponentId": 81,
+   "games": 167,
+   "wins": 104
+  },
+  {
+   "championId": 14,
+   "role": "MIDDLE",
+   "opponentId": 910,
+   "games": 158,
+   "wins": 60
+  },
+  {
+   "championId": 14,
+   "role": "MIDDLE",
+   "opponentId": 142,
+   "games": 106,
+   "wins": 59
+  },
+  {
+   "championId": 14,
+   "role": "MIDDLE",
+   "opponentId": 246,
+   "games": 73,
+   "wins": 46
   },
   {
    "championId": 14,
@@ -3161,13 +3238,6 @@
    "opponentId": 48,
    "games": 67,
    "wins": 29
-  },
-  {
-   "championId": 29,
-   "role": "BOTTOM",
-   "opponentId": 222,
-   "games": 3509,
-   "wins": 1900
   },
   {
    "championId": 29,
@@ -5110,13 +5180,6 @@
   },
   {
    "championId": 45,
-   "role": "BOTTOM",
-   "opponentId": 99,
-   "games": 45,
-   "wins": 25
-  },
-  {
-   "championId": 45,
    "role": "MIDDLE",
    "opponentId": 245,
    "games": 814,
@@ -5359,13 +5422,6 @@
    "opponentId": 202,
    "games": 1063,
    "wins": 568
-  },
-  {
-   "championId": 50,
-   "role": "BOTTOM",
-   "opponentId": 81,
-   "games": 827,
-   "wins": 465
   },
   {
    "championId": 50,
@@ -6210,16 +6266,16 @@
   {
    "championId": 55,
    "role": "BOTTOM",
-   "opponentId": 910,
-   "games": 84,
-   "wins": 34
+   "opponentId": 161,
+   "games": 65,
+   "wins": 36
   },
   {
    "championId": 55,
    "role": "BOTTOM",
-   "opponentId": 161,
-   "games": 65,
-   "wins": 36
+   "opponentId": 8,
+   "games": 62,
+   "wins": 24
   },
   {
    "championId": 55,
@@ -7473,13 +7529,6 @@
    "opponentId": 110,
    "games": 42,
    "wins": 16
-  },
-  {
-   "championId": 69,
-   "role": "MIDDLE",
-   "opponentId": 103,
-   "games": 673,
-   "wins": 301
   },
   {
    "championId": 69,
@@ -8863,13 +8912,6 @@
   {
    "championId": 81,
    "role": "BOTTOM",
-   "opponentId": 50,
-   "games": 827,
-   "wins": 362
-  },
-  {
-   "championId": 81,
-   "role": "BOTTOM",
    "opponentId": 101,
    "games": 634,
    "wins": 292
@@ -8880,6 +8922,13 @@
    "opponentId": 85,
    "games": 538,
    "wins": 274
+  },
+  {
+   "championId": 81,
+   "role": "BOTTOM",
+   "opponentId": 8,
+   "games": 371,
+   "wins": 158
   },
   {
    "championId": 81,
@@ -9090,6 +9139,13 @@
    "opponentId": 80,
    "games": 178,
    "wins": 70
+  },
+  {
+   "championId": 81,
+   "role": "MIDDLE",
+   "opponentId": 14,
+   "games": 167,
+   "wins": 63
   },
   {
    "championId": 81,
@@ -9776,6 +9832,13 @@
    "opponentId": 61,
    "games": 800,
    "wins": 380
+  },
+  {
+   "championId": 90,
+   "role": "MIDDLE",
+   "opponentId": 14,
+   "games": 400,
+   "wins": 158
   },
   {
    "championId": 90,
@@ -10529,13 +10592,6 @@
   {
    "championId": 99,
    "role": "BOTTOM",
-   "opponentId": 45,
-   "games": 45,
-   "wins": 20
-  },
-  {
-   "championId": 99,
-   "role": "BOTTOM",
    "opponentId": 8,
    "games": 32,
    "wins": 11
@@ -11026,16 +11082,16 @@
   {
    "championId": 103,
    "role": "MIDDLE",
-   "opponentId": 69,
-   "games": 673,
-   "wins": 372
+   "opponentId": 92,
+   "games": 359,
+   "wins": 207
   },
   {
    "championId": 103,
    "role": "MIDDLE",
-   "opponentId": 92,
-   "games": 359,
-   "wins": 207
+   "opponentId": 14,
+   "games": 347,
+   "wins": 209
   },
   {
    "championId": 103,
@@ -13693,6 +13749,13 @@
   {
    "championId": 142,
    "role": "MIDDLE",
+   "opponentId": 14,
+   "games": 106,
+   "wins": 47
+  },
+  {
+   "championId": 142,
+   "role": "MIDDLE",
    "opponentId": 887,
    "games": 101,
    "wins": 39
@@ -15441,6 +15504,13 @@
    "wins": 271
   },
   {
+   "championId": 202,
+   "role": "BOTTOM",
+   "opponentId": 8,
+   "games": 463,
+   "wins": 235
+  },
+  {
    "championId": 203,
    "role": "JUNGLE",
    "opponentId": 141,
@@ -15574,18 +15644,18 @@
    "wins": 99
   },
   {
+   "championId": 221,
+   "role": "BOTTOM",
+   "opponentId": 8,
+   "games": 128,
+   "wins": 70
+  },
+  {
    "championId": 222,
    "role": "BOTTOM",
    "opponentId": 145,
    "games": 8831,
    "wins": 4706
-  },
-  {
-   "championId": 222,
-   "role": "BOTTOM",
-   "opponentId": 29,
-   "games": 3509,
-   "wins": 1609
   },
   {
    "championId": 222,
@@ -15607,6 +15677,13 @@
    "opponentId": 85,
    "games": 323,
    "wins": 177
+  },
+  {
+   "championId": 222,
+   "role": "BOTTOM",
+   "opponentId": 8,
+   "games": 212,
+   "wins": 96
   },
   {
    "championId": 222,
@@ -16549,6 +16626,13 @@
   {
    "championId": 245,
    "role": "MIDDLE",
+   "opponentId": 14,
+   "games": 185,
+   "wins": 114
+  },
+  {
+   "championId": 245,
+   "role": "MIDDLE",
    "opponentId": 79,
    "games": 157,
    "wins": 69
@@ -16678,6 +16762,13 @@
    "opponentId": 54,
    "games": 118,
    "wins": 52
+  },
+  {
+   "championId": 246,
+   "role": "MIDDLE",
+   "opponentId": 14,
+   "games": 73,
+   "wins": 27
   },
   {
    "championId": 246,
@@ -19118,13 +19209,6 @@
   {
    "championId": 800,
    "role": "MIDDLE",
-   "opponentId": 14,
-   "games": 49,
-   "wins": 16
-  },
-  {
-   "championId": 800,
-   "role": "MIDDLE",
    "opponentId": 92,
    "games": 47,
    "wins": 19
@@ -20637,13 +20721,6 @@
   {
    "championId": 910,
    "role": "BOTTOM",
-   "opponentId": 55,
-   "games": 84,
-   "wins": 50
-  },
-  {
-   "championId": 910,
-   "role": "BOTTOM",
    "opponentId": 134,
    "games": 83,
    "wins": 36
@@ -20745,6 +20822,13 @@
    "opponentId": 91,
    "games": 334,
    "wins": 179
+  },
+  {
+   "championId": 910,
+   "role": "MIDDLE",
+   "opponentId": 14,
+   "games": 158,
+   "wins": 98
   },
   {
    "championId": 910,
