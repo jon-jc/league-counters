@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetchedAt": "2026-12-27T06:36:27.472Z",
+  "fetchedAt": "2026-12-27T14:00:28.132Z",
   "championRoles": 264,
   "covered": 265
  },
@@ -10964,8 +10964,8 @@
    "championId": 107,
    "role": "JUNGLE",
    "opponentId": 126,
-   "games": 1815,
-   "wins": 974
+   "games": 1822,
+   "wins": 978
   },
   {
    "championId": 107,
@@ -10978,8 +10978,8 @@
    "championId": 107,
    "role": "JUNGLE",
    "opponentId": 238,
-   "games": 1509,
-   "wins": 816
+   "games": 1521,
+   "wins": 822
   },
   {
    "championId": 107,
@@ -11013,8 +11013,8 @@
    "championId": 107,
    "role": "JUNGLE",
    "opponentId": 805,
-   "games": 347,
-   "wins": 190
+   "games": 351,
+   "wins": 192
   },
   {
    "championId": 107,
@@ -12014,8 +12014,8 @@
    "championId": 126,
    "role": "JUNGLE",
    "opponentId": 107,
-   "games": 1815,
-   "wins": 841
+   "games": 1822,
+   "wins": 844
   },
   {
    "championId": 126,
@@ -15409,8 +15409,8 @@
    "championId": 238,
    "role": "JUNGLE",
    "opponentId": 107,
-   "games": 1509,
-   "wins": 693
+   "games": 1521,
+   "wins": 699
   },
   {
    "championId": 238,
@@ -18292,16 +18292,16 @@
   {
    "championId": 805,
    "role": "JUNGLE",
-   "opponentId": 76,
-   "games": 348,
-   "wins": 182
+   "opponentId": 107,
+   "games": 351,
+   "wins": 159
   },
   {
    "championId": 805,
    "role": "JUNGLE",
-   "opponentId": 107,
-   "games": 347,
-   "wins": 157
+   "opponentId": 76,
+   "games": 348,
+   "wins": 182
   },
   {
    "championId": 805,
